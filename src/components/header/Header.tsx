@@ -4,11 +4,10 @@ import { IconBellRinging } from '@tabler/icons-react';
 import { IconSettings } from '@tabler/icons-react';
 import { Avatar, Indicator } from '@mantine/core';
 import NavLinks from './NavLinks';
-// import { NavLink } from 'react-router-dom';
 
 function Header() {
     return (
-        <div className="w-full bg-mine-shaft-950 h-25 text-white flex justify-between px-10 items-center font-['Redaction_20',serif]">
+        <div className= "sticky top-0 z-1000 w-full bg-mine-shaft-950 h-25 text-white flex justify-between px-10 items-center font-['Redaction_20',serif]">
             <div className='flex gap-2 items-end'>
                 <span><IconTelescope stroke={3} className='h-10 w-10 text-chardonnay-500'/></span>
                 <h1 className='text-3xl font-bold text bg-linear-to-r from-chardonnay-500 to-purple-500 bg-clip-text text-transparent'>KudosHire</h1>

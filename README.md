@@ -63,6 +63,13 @@ This project follows [Conventional Commits](https://www.conventionalcommits.org/
 ```
 
 Types: `feat`, `fix`, `style`, `refactor`, `docs`, `chore`.
+Type	Use for
+feat	A new feature
+fix	A bug fix
+style	Formatting or CSS changes with no logic change
+refactor	Code restructuring with no behaviour change
+docs	README or comments
+chore	Setup, dependencies, config
 
 Examples:
 
